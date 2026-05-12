@@ -5,7 +5,7 @@ import pandas as pd
 
 from top_k_service import run_top_k
 
-CSV_PATH = "data/Hotel_Reviews.csv"
+CSV_PATH = "data/Hotels_Cleaned.csv"
 COL_HOTEL_NAME = "Hotel_Name"
 COL_POS_REVIEW = "Positive_Review"
 NUM_CANDIDATES = 10
@@ -53,3 +53,7 @@ def topk_api(body: TopKRequest):
         })
 
     return {"top_k_hotels": output}
+
+
+
+
